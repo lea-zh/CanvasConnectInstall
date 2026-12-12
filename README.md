@@ -1,6 +1,6 @@
 # CanvasConnect
 
-Mac app that connects Claude or Codex to your Figma canvas.
+Mac app that connects Claude Desktop to your Figma canvas.
 
 ## Install
 
